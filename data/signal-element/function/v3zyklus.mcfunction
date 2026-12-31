@@ -15,9 +15,9 @@ tag @a[tag=EtiSigEl.3Ausgewaehlt] remove EtiSigEl.3Ausgewaehlt
 scoreboard players add @e[type=minecraft:area_effect_cloud,tag=EtiSigEl.3Signal] PZSigEl.3Wert 1
 
 # Je nach dem welchen Wert die Partikelwolke besitzt, werden die Partikel anders gefärbt sein.
-execute at @e[type=minecraft:area_effect_cloud,tag=EtiSigEl.3Signal,scores={PZSigEl.3Wert=1..10}] run particle minecraft:block{block_state:{Name:"minecraft:yellow_concrete"} } ~ ~ ~ 0 0 0 0.1 1 force @a[distance=..25]
-execute at @e[type=minecraft:area_effect_cloud,tag=EtiSigEl.3Signal,scores={PZSigEl.3Wert=11..20}] run particle minecraft:block{block_state:{Name:"minecraft:red_concrete"} } ~ ~ ~ 0 0 0 0.1 1 force @a[distance=..25]
-execute at @e[type=minecraft:area_effect_cloud,tag=EtiSigEl.3Signal,scores={PZSigEl.3Wert=21..60}] run particle minecraft:block{block_state:{Name:"minecraft:purple_concrete"} } ~ ~ ~ 0 0 0 0.1 1 force @a[distance=..25]
+execute at @e[type=minecraft:area_effect_cloud,tag=EtiSigEl.3Signal,scores={PZSigEl.3Wert=1..10}] run particle minecraft:block{block_state:{id:"minecraft:yellow_concrete"} } ~ ~ ~ 0 0 0 0.1 1 force @a[distance=..25]
+execute at @e[type=minecraft:area_effect_cloud,tag=EtiSigEl.3Signal,scores={PZSigEl.3Wert=11..20}] run particle minecraft:block{block_state:{id:"minecraft:red_concrete"} } ~ ~ ~ 0 0 0 0.1 1 force @a[distance=..25]
+execute at @e[type=minecraft:area_effect_cloud,tag=EtiSigEl.3Signal,scores={PZSigEl.3Wert=21..60}] run particle minecraft:block{block_state:{id:"minecraft:purple_concrete"} } ~ ~ ~ 0 0 0 0.1 1 force @a[distance=..25]
 
 # Wenn ein Empfänger-Rüstungsständer irgend einen Wert über null besitzt, wird sein Wert um eins verringert.
 scoreboard players remove @e[type=minecraft:armor_stand,tag=EtiSigEl.3Empfaenger,scores={PZSigEl.3Wert=1..}] PZSigEl.3Wert 1
